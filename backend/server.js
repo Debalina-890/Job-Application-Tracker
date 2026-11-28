@@ -6,8 +6,19 @@ require("dotenv").config();
 const connectDB = require("./db");
 
 const app = express();
-app.use(cors());
+
+app.use(cors({
+    origin: [
+        "http://localhost:5500",
+        "http://127.0.0.1:5500",
+        "http://192.168.1.109:5500"
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    allowedHeaders: ["Content-Type"]
+}));
+
 app.use(express.json());
+
 const PORT = 5000;
 
 async function startServer() {
