@@ -11,7 +11,8 @@ app.use(cors({
     origin: [
         "http://localhost:5500",
         "http://127.0.0.1:5500",
-        "http://192.168.1.109:5500"
+        "http://192.168.1.109:5500",
+        "https://job-application-tracker-frontend-beta.vercel.app"
     ],
     methods: ["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ["Content-Type"]
