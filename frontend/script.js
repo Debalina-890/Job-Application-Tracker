@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:5000/api/applications";
-
+const API_URL = "https://job-application-tracker-qx1m.onrender.com/api/applications";
 let applications = [];
 let editingId = null;
 
